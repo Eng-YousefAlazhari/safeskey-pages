@@ -18,7 +18,7 @@ Your vault stays on your device, encrypted locally. SafeKey is built with a **ze
 
 ## Download (Android)
 
-**[Download SafeKey 0.1.0 (Android release, ZIP)](./downloads/SafeKey-0.1.0-android-release.zip)** — 41.5 MB
+**[Download SafeKey v0.1.0 (Android release, ZIP)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)** — 41.5 MB
 
 The ZIP contains the official release APKs split by CPU architecture plus a short install guide:
 
@@ -40,7 +40,7 @@ Install **only one** APK matching your device. SHA-256 checksums are included in
 - [Home page](./index.md)
 - [Privacy Policy](./privacy-policy.md)
 - [OAuth Verification Note](./oauth-verification-note.md)
-- [Download SafeKey 0.1.0 (ZIP)](./downloads/SafeKey-0.1.0-android-release.zip)
+- [Download SafeKey v0.1.0 (ZIP) from GitHub Releases](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)
 
 ## Contact
 

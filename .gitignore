@@ -1,0 +1,3 @@
+# Installers and archives are distributed via GitHub Releases, not committed to Git.
+*.apk
+*.zip

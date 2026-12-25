@@ -17,7 +17,7 @@ SafeKey يساعدك على حفظ كلمات المرور والبيانات ا
 - لا إعلانات ولا بيع للبيانات.
 
 ### الروابط
-- [تحميل SafeKey 0.1.0 لأندرويد (ملف مضغوط)](./downloads/SafeKey-0.1.0-android-release.zip)
+- [تحميل SafeKey v0.1.0 لأندرويد (ملف مضغوط من GitHub Releases)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)
 - [سياسة الخصوصية / Privacy Policy](./privacy-policy.md)
 - [ملاحظة تحقق OAuth / OAuth Verification Note](./oauth-verification-note.md)
 
@@ -35,7 +35,7 @@ SafeKey helps you keep passwords and sensitive data securely on your device, wit
 - No ads and no data selling.
 
 ### Links
-- [Download SafeKey 0.1.0 for Android (ZIP)](./downloads/SafeKey-0.1.0-android-release.zip)
+- [Download SafeKey v0.1.0 for Android (ZIP) from GitHub Releases](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)
 - [README](./README.md)
 - [Privacy Policy](./privacy-policy.md)
 - [OAuth Verification Note](./oauth-verification-note.md)
