@@ -16,8 +16,14 @@ SafeKey يساعدك على حفظ كلمات المرور والبيانات ا
 - يمكنك عرض النسخ السحابية واستعادتها من داخل التطبيق.
 - لا إعلانات ولا بيع للبيانات.
 
+### التحميل (أندرويد)
+- **[تحميل SafeKey v0.1.0 — نسخة arm64-v8a (موصى بها لمعظم الهواتف الحديثة)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-arm64-v8a.apk)** — 24.3 MB
+- نسخ أخرى عند الحاجة فقط:
+  - [armeabi-v7a](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-armeabi-v7a.apk) للأجهزة القديمة جداً (32-bit)
+  - [x86_64](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-x86_64.apk) للمحاكي / أجهزة x86
+- ثبّت ملف APK واحداً فقط. إذا ظهر تعارض تثبيت، احذف النسخة السابقة أولاً **بعد عمل نسخة احتياطية مشفّرة**، لأن حذف التطبيق يزيل بيانات الخزنة المحلية.
+
 ### الروابط
-- [تحميل SafeKey v0.1.0 لأندرويد (ملف مضغوط من GitHub Releases)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)
 - [سياسة الخصوصية / Privacy Policy](./privacy-policy.md)
 - [ملاحظة تحقق OAuth / OAuth Verification Note](./oauth-verification-note.md)
 
@@ -34,8 +40,14 @@ SafeKey helps you keep passwords and sensitive data securely on your device, wit
 - Browse and restore cloud backups from inside the app.
 - No ads and no data selling.
 
+### Download (Android)
+- **[Download SafeKey v0.1.0 — arm64-v8a APK (recommended for most modern phones)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-arm64-v8a.apk)** — 24.3 MB
+- Other builds (only if needed):
+  - [armeabi-v7a](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-armeabi-v7a.apk) for very old 32-bit devices
+  - [x86_64](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-x86_64.apk) for emulators / x86 devices
+- Install **only one** APK. If Android shows an install conflict, uninstall the previous version first — **make an encrypted backup before uninstalling**, because local vault data is removed with the app.
+
 ### Links
-- [Download SafeKey v0.1.0 for Android (ZIP) from GitHub Releases](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)
 - [README](./README.md)
 - [Privacy Policy](./privacy-policy.md)
 - [OAuth Verification Note](./oauth-verification-note.md)

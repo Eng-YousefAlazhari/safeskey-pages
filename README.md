@@ -18,15 +18,16 @@ Your vault stays on your device, encrypted locally. SafeKey is built with a **ze
 
 ## Download (Android)
 
-**[Download SafeKey v0.1.0 (Android release, ZIP)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)** — 41.5 MB
+**[Download SafeKey v0.1.0 — arm64-v8a APK (recommended)](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-arm64-v8a.apk)** — 24.3 MB
 
-The ZIP contains the official release APKs split by CPU architecture plus a short install guide:
+This is the right build for **most modern Android phones** (64-bit ARM). Download the APK directly and open it to install — no ZIP extraction needed.
 
-- `SafeKey-0.1.0-arm64-v8a.apk` — most modern Android phones (64-bit ARM, recommended)
-- `SafeKey-0.1.0-armeabi-v7a.apk` — older 32-bit ARM devices
-- `SafeKey-0.1.0-x86_64.apk` — 64-bit x86 devices / emulators
+Other builds (only if your device needs them):
 
-Install **only one** APK matching your device. SHA-256 checksums are included inside the ZIP so you can verify the files before installing.
+- [SafeKey-0.1.0-armeabi-v7a.apk](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-armeabi-v7a.apk) — very old 32-bit ARM devices
+- [SafeKey-0.1.0-x86_64.apk](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-x86_64.apk) — 64-bit x86 devices / emulators
+
+Install **only one** APK. If Android shows an install conflict, uninstall the previous SafeKey version first — **make an encrypted backup before uninstalling**, because local vault data is removed with the app.
 
 ## How it protects your data
 
@@ -40,7 +41,7 @@ Install **only one** APK matching your device. SHA-256 checksums are included in
 - [Home page](./index.md)
 - [Privacy Policy](./privacy-policy.md)
 - [OAuth Verification Note](./oauth-verification-note.md)
-- [Download SafeKey v0.1.0 (ZIP) from GitHub Releases](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-android-release.zip)
+- [Download SafeKey v0.1.0 (arm64-v8a APK) from GitHub Releases](https://github.com/Eng-YousefAlazhari/safeskey-pages/releases/download/v0.1.0/SafeKey-0.1.0-arm64-v8a.apk)
 
 ## Contact
 
